@@ -1,0 +1,150 @@
+{
+  "ui": {
+    "title": "Which 80s/90s cartoon should I watch?",
+    "next": "Next",
+    "restart": "Start over",
+    "pick_something": "Please select at least one answer.",
+    "result_header": "Recommended cartoons:",
+    "no_results": "Nothing matches your answers."
+  },
+  "questions": {
+    "source": {
+      "text": "What should the cartoon be based on?",
+      "options": {
+        "video-games": "Video games",
+        "movies": "Movies",
+        "celebrity": "A celebrity",
+        "animals": "Animals, furries and the like",
+        "something-else": "Something else"
+      }
+    },
+    "nintendo": {
+      "text": "Should it be a Nintendo franchise?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "r-rated": {
+      "text": "Was the source movie R-rated?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "animals": {
+      "text": "Which animals interest you? (pick any)",
+      "options": {
+        "cats": "Cats",
+        "rodents": "Rodents",
+        "dinosaurs": "Dinosaurs",
+        "ducks": "Ducks",
+        "bears": "Bears",
+        "monkeys": "Monkeys",
+        "cows": "Cows",
+        "abominations": "Godless abominations",
+        "other-animals": "Other animals"
+      }
+    },
+    "theme": {
+      "text": "Should the cartoon have a theme? (pick any)",
+      "options": {
+        "giant-robots": "Giant robots",
+        "post-apocalyptic": "Post-apocalyptic",
+        "space": "Space",
+        "swords-and-sorcery": "Swords and sorcery",
+        "military-and-law": "Military and law",
+        "cowboys": "Cowboys",
+        "none-of-these": "None of these"
+      }
+    },
+    "want-to-see": {
+      "text": "What do you want to see in this cartoon?",
+      "options": {
+        "kids": "Kids doing awesome things",
+        "computers": "Computers",
+        "outrageous": "Something outrageous",
+        "undead": "The undead",
+        "understandable": "Just something I can understand",
+        "unintelligible": "Something unintelligible"
+      }
+    },
+    "educational": {
+      "text": "Should it be educational?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    },
+    "awesome-way": {
+      "text": "Unintelligible, but in an awesome way?",
+      "options": {
+        "yes": "Yes",
+        "no": "No"
+      }
+    }
+  },
+  "solutions": {
+    "super-mario-show": "The Super Mario Bros. Super Show",
+    "zelda": "The Legend of Zelda",
+    "pokemon": "Pokemon",
+    "sonic": "Adventures of Sonic the Hedgehog",
+    "mega-man": "Mega Man",
+    "street-fighter": "Street Fighter",
+    "rambo": "Rambo and the Force of Freedom",
+    "robocop": "Robocop: The Animated Series",
+    "highlander": "Highlander: The Animated Series",
+    "real-ghostbusters": "The Real Ghostbusters",
+    "extreme-ghostbusters": "Extreme Ghostbusters",
+    "james-bond-jr": "James Bond Jr.",
+    "chuck-norris": "Chuck Norris: Karate Kommandos",
+    "mister-t": "Mister T",
+    "thundercats": "ThunderCats",
+    "swat-kats": "SWAT Kats",
+    "biker-mice": "Biker Mice from Mars",
+    "danger-mouse": "Danger Mouse",
+    "chip-n-dale": "Chip 'n Dale Rescue Rangers",
+    "cadillacs-and-dinosaurs": "Cadillacs and Dinosaurs",
+    "extreme-dinosaurs": "Extreme Dinosaurs",
+    "dino-riders": "Dino-Riders",
+    "ducktales": "DuckTales",
+    "darkwing-duck": "Darkwing Duck",
+    "count-duckula": "Count Duckula",
+    "talespin": "TaleSpin",
+    "gummi-bears": "Disney's Adventures of the Gummi Bears",
+    "care-bears": "The Care Bears",
+    "space-monkeys": "Captain Simian and the Space Monkeys",
+    "moo-mesa": "Wild West Cowboys of Moo Mesa",
+    "tmnt": "Teenage Mutant Ninja Turtles",
+    "street-sharks": "Street Sharks",
+    "gargoyles": "Gargoyles",
+    "smurfs": "Smurfs",
+    "snorks": "Snorks",
+    "robotech": "Robotech",
+    "voltron": "Voltron",
+    "transformers": "Transformers",
+    "spiral-zone": "Spiral Zone",
+    "exosquad": "Exosquad",
+    "silverhawks": "SilverHawks",
+    "thundarr": "Thundarr the Barbarian",
+    "he-man": "He-Man and the Masters of the Universe",
+    "conan": "Conan the Adventurer",
+    "gi-joe": "G.I. Joe",
+    "mask": "M.A.S.K.",
+    "cops": "C.O.P.S.",
+    "galaxy-rangers": "The Adventures of the Galaxy Rangers",
+    "bravestarr": "BraveStarr",
+    "magic-school-bus": "The Magic School Bus",
+    "captain-planet": "Captain Planet and the Planeteers",
+    "bionic-six": "Bionic Six",
+    "mighty-max": "Mighty Max",
+    "jonny-quest": "The Real Adventures of Jonny Quest",
+    "reboot": "ReBoot",
+    "jem": "Jem",
+    "skeleton-warriors": "Skeleton Warriors",
+    "mummies-alive": "Mummies Alive",
+    "david-the-gnome": "The World of David the Gnome",
+    "inhumanoids": "Inhumanoids",
+    "aeon-flux": "Aeon Flux"
+  }
+}
